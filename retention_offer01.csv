@@ -52,12 +52,12 @@ id,tenure,usage,nps,offer,renew
 51,71,22.9,Promoter,0,1
 52,24,10.4,Promoter,0,0
 53,8,8.4,Detractor,0,0
-54,20,25.8,Passive,1,0
+54,20,25.8,Passive,1,1
 55,15,11.9,Passive,0,1
 56,23,19.0,Promoter,0,1
 57,29,13.7,Passive,0,0
 58,44,9.8,Promoter,0,1
-59,1,22.3,Passive,1,0
+59,1,22.3,Passive,1,1
 60,12,20.2,Passive,0,1
 61,58,8.6,Promoter,0,1
 62,34,17.4,Promoter,0,1
@@ -79,7 +79,7 @@ id,tenure,usage,nps,offer,renew
 78,23,28.3,Promoter,0,1
 79,17,19.2,Promoter,0,1
 80,9,19.6,Passive,0,1
-81,5,16.3,Passive,1,0
+81,5,16.3,Passive,1,1
 82,1,11.5,Detractor,1,0
 83,34,16.1,Promoter,0,1
 84,108,14.7,Promoter,0,1
@@ -115,7 +115,7 @@ id,tenure,usage,nps,offer,renew
 114,4,17.2,Passive,0,0
 115,4,32.2,Promoter,0,1
 116,13,26.7,Promoter,0,1
-117,26,4.9,Passive,1,0
+117,26,4.9,Passive,1,1
 118,11,10.6,Detractor,1,0
 119,7,3.7,Detractor,1,0
 120,17,20.0,Passive,0,1
@@ -170,7 +170,7 @@ id,tenure,usage,nps,offer,renew
 169,13,15.0,Promoter,0,1
 170,26,13.6,Promoter,0,1
 171,6,7.5,Passive,0,1
-172,32,10.2,Passive,1,0
+172,32,10.2,Passive,1,1
 173,11,16.5,Detractor,1,0
 174,14,15.1,Passive,1,0
 175,28,16.1,Promoter,0,0
@@ -196,9 +196,9 @@ id,tenure,usage,nps,offer,renew
 195,1,11.6,Passive,0,1
 196,21,37.2,Promoter,0,1
 197,12,27.3,Promoter,0,1
-198,30,7.1,Passive,1,0
+198,30,7.1,Passive,1,1
 199,49,5.2,Detractor,1,0
-200,4,7.3,Detractor,1,0
+200,4,7.3,Detractor,1,1
 201,31,44.4,Promoter,1,1
 202,16,35.5,Promoter,0,1
 203,23,17.6,Promoter,0,1
@@ -230,7 +230,7 @@ id,tenure,usage,nps,offer,renew
 229,17,31.9,Promoter,0,1
 230,8,13.2,Detractor,1,0
 231,46,13.6,Promoter,0,0
-232,11,7.3,Detractor,1,0
+232,11,7.3,Detractor,1,1
 233,18,25.9,Promoter,1,1
 234,67,15.7,Promoter,1,1
 235,8,16.1,Passive,0,0
@@ -270,7 +270,7 @@ id,tenure,usage,nps,offer,renew
 269,21,9.3,Detractor,1,1
 270,37,23.0,Promoter,0,0
 271,33,9.3,Passive,1,1
-272,24,6.9,Detractor,1,0
+272,24,6.9,Detractor,1,1
 273,20,14.6,Promoter,0,0
 274,24,19.3,Passive,0,0
 275,6,32.3,Promoter,0,1
@@ -388,7 +388,7 @@ id,tenure,usage,nps,offer,renew
 387,9,10.3,Detractor,1,1
 388,28,5.9,Detractor,1,0
 389,15,23.0,Passive,1,1
-390,16,27.5,Passive,1,0
+390,16,27.5,Passive,1,1
 391,9,31.7,Passive,0,0
 392,51,9.8,Promoter,0,1
 393,51,20.0,Promoter,1,1
@@ -413,7 +413,7 @@ id,tenure,usage,nps,offer,renew
 412,10,7.7,Passive,1,1
 413,44,14.2,Promoter,1,1
 414,22,25.0,Promoter,0,1
-415,5,23.6,Passive,1,0
+415,5,23.6,Passive,1,1
 416,3,13.6,Passive,1,1
 417,18,6.8,Passive,0,0
 418,19,8.5,Promoter,0,1
@@ -520,9 +520,9 @@ id,tenure,usage,nps,offer,renew
 519,47,21.0,Promoter,0,1
 520,37,13.4,Promoter,0,1
 521,10,16.2,Detractor,0,0
-522,38,11.0,Passive,1,0
+522,38,11.0,Passive,1,1
 523,7,18.5,Detractor,1,0
-524,18,17.3,Passive,1,0
+524,18,17.3,Passive,1,1
 525,15,11.6,Passive,1,1
 526,40,15.6,Promoter,0,1
 527,11,5.7,Passive,0,0
@@ -595,11 +595,11 @@ id,tenure,usage,nps,offer,renew
 594,11,9.3,Passive,0,1
 595,6,7.4,Detractor,0,1
 596,26,22.1,Promoter,0,1
-597,29,9.6,Detractor,1,0
+597,29,9.6,Detractor,1,1
 598,19,21.2,Promoter,0,1
 599,64,11.1,Promoter,0,1
 600,68,36.5,Promoter,0,1
-601,14,12.3,Detractor,1,0
+601,14,12.3,Detractor,1,1
 602,29,37.2,Promoter,0,1
 603,22,9.7,Promoter,0,0
 604,90,12.7,Promoter,0,1
@@ -657,7 +657,7 @@ id,tenure,usage,nps,offer,renew
 656,34,17.9,Promoter,0,1
 657,24,42.9,Promoter,0,1
 658,16,27.8,Promoter,1,1
-659,5,15.8,Passive,1,0
+659,5,15.8,Passive,1,1
 660,18,10.9,Passive,0,1
 661,11,28.5,Passive,0,1
 662,29,6.6,Detractor,1,1
@@ -831,7 +831,7 @@ id,tenure,usage,nps,offer,renew
 830,10,10.3,Passive,0,1
 831,25,49.2,Promoter,1,1
 832,41,4.0,Detractor,1,1
-833,48,17.4,Promoter,1,1
+833,48,17.4,Promoter,1,0
 834,20,35.3,Promoter,1,1
 835,17,12.8,Passive,1,1
 836,18,11.8,Detractor,1,1
@@ -861,7 +861,7 @@ id,tenure,usage,nps,offer,renew
 860,48,36.4,Promoter,0,1
 861,28,24.2,Promoter,0,1
 862,62,35.7,Promoter,0,0
-863,21,13.2,Passive,1,0
+863,21,13.2,Passive,1,1
 864,1,36.0,Promoter,0,1
 865,28,8.9,Detractor,1,1
 866,1,9.7,Detractor,1,0
@@ -928,16 +928,16 @@ id,tenure,usage,nps,offer,renew
 927,17,23.6,Promoter,0,1
 928,25,20.7,Promoter,0,1
 929,10,7.1,Detractor,0,0
-930,14,14.5,Detractor,1,0
+930,14,14.5,Detractor,1,1
 931,44,14.1,Promoter,0,1
 932,8,38.5,Promoter,0,1
 933,16,21.3,Detractor,1,1
 934,5,9.1,Passive,1,0
 935,72,32.2,Promoter,0,1
 936,12,4.2,Detractor,1,1
-937,13,9.7,Detractor,1,0
+937,13,9.7,Detractor,1,1
 938,7,20.0,Promoter,0,1
-939,22,7.4,Detractor,1,0
+939,22,7.4,Detractor,1,1
 940,13,18.5,Detractor,1,1
 941,21,4.9,Detractor,1,0
 942,26,15.7,Passive,1,1
@@ -975,14 +975,14 @@ id,tenure,usage,nps,offer,renew
 974,14,18.6,Detractor,1,1
 975,10,11.7,Detractor,0,0
 976,12,5.9,Detractor,1,1
-977,22,9.3,Passive,1,0
+977,22,9.3,Passive,1,1
 978,22,20.4,Detractor,1,1
 979,18,8.7,Passive,1,1
 980,39,28.4,Promoter,0,1
 981,33,23.8,Promoter,1,1
 982,31,11.3,Promoter,0,1
 983,16,28.7,Promoter,0,0
-984,27,14.4,Detractor,1,0
+984,27,14.4,Detractor,1,1
 985,15,19.0,Passive,0,1
 986,3,9.5,Passive,0,0
 987,27,10.6,Passive,1,1
@@ -1055,7 +1055,7 @@ id,tenure,usage,nps,offer,renew
 1054,32,19.8,Promoter,0,1
 1055,19,10.9,Passive,1,1
 1056,25,3.2,Passive,0,1
-1057,20,21.7,Detractor,1,0
+1057,20,21.7,Detractor,1,1
 1058,60,30.1,Promoter,0,1
 1059,22,13.2,Passive,0,1
 1060,22,11.5,Detractor,0,1
@@ -1126,7 +1126,7 @@ id,tenure,usage,nps,offer,renew
 1125,13,18.1,Passive,1,1
 1126,41,25.3,Promoter,0,1
 1127,21,3.5,Detractor,1,0
-1128,26,13.8,Detractor,1,0
+1128,26,13.8,Detractor,1,1
 1129,21,20.4,Passive,1,1
 1130,47,22.7,Promoter,0,1
 1131,16,14.1,Passive,0,1
@@ -1148,7 +1148,7 @@ id,tenure,usage,nps,offer,renew
 1147,31,27.7,Promoter,0,1
 1148,5,17.2,Passive,0,0
 1149,32,7.6,Detractor,1,1
-1150,6,24.1,Passive,1,0
+1150,6,24.1,Passive,1,1
 1151,34,12.6,Promoter,0,1
 1152,12,4.8,Passive,0,0
 1153,23,23.3,Promoter,0,0
@@ -1204,7 +1204,7 @@ id,tenure,usage,nps,offer,renew
 1203,5,32.7,Passive,0,1
 1204,30,22.2,Promoter,0,1
 1205,9,2.7,Detractor,1,1
-1206,2,29.4,Passive,1,0
+1206,2,29.4,Passive,1,1
 1207,35,31.1,Promoter,0,1
 1208,14,14.1,Detractor,1,1
 1209,56,15.1,Promoter,1,1
@@ -1215,7 +1215,7 @@ id,tenure,usage,nps,offer,renew
 1214,29,20.0,Promoter,0,1
 1215,24,12.3,Passive,1,1
 1216,8,18.2,Passive,0,0
-1217,10,20.1,Detractor,1,0
+1217,10,20.1,Detractor,1,1
 1218,73,10.0,Promoter,0,1
 1219,20,11.5,Passive,0,1
 1220,15,7.4,Detractor,0,0
@@ -1227,7 +1227,7 @@ id,tenure,usage,nps,offer,renew
 1226,10,12.5,Detractor,1,1
 1227,13,26.8,Promoter,0,0
 1228,11,20.0,Promoter,0,1
-1229,18,10.9,Detractor,1,0
+1229,18,10.9,Detractor,1,1
 1230,22,11.5,Passive,0,0
 1231,65,17.7,Promoter,0,1
 1232,17,12.8,Passive,1,1
@@ -1267,7 +1267,7 @@ id,tenure,usage,nps,offer,renew
 1266,47,11.5,Passive,1,1
 1267,11,11.0,Passive,1,1
 1268,48,18.3,Promoter,0,1
-1269,7,11.5,Detractor,1,0
+1269,7,11.5,Detractor,1,1
 1270,19,9.3,Detractor,1,1
 1271,29,25.9,Promoter,0,1
 1272,30,13.9,Promoter,0,1
@@ -1423,7 +1423,7 @@ id,tenure,usage,nps,offer,renew
 1422,24,31.2,Promoter,0,1
 1423,21,12.5,Promoter,0,1
 1424,3,23.4,Passive,1,1
-1425,16,8.0,Passive,1,0
+1425,16,8.0,Passive,1,1
 1426,23,21.8,Promoter,0,1
 1427,21,63.3,Promoter,0,1
 1428,30,18.3,Passive,1,1
@@ -1457,7 +1457,7 @@ id,tenure,usage,nps,offer,renew
 1456,33,12.3,Passive,1,0
 1457,49,25.5,Promoter,0,1
 1458,96,13.6,Promoter,1,1
-1459,6,11.2,Detractor,1,0
+1459,6,11.2,Detractor,1,1
 1460,56,12.8,Promoter,0,1
 1461,21,8.8,Passive,1,1
 1462,28,18.1,Promoter,0,1
@@ -1483,7 +1483,7 @@ id,tenure,usage,nps,offer,renew
 1482,28,3.8,Passive,1,1
 1483,33,13.1,Passive,1,1
 1484,19,4.2,Detractor,1,1
-1485,15,10.4,Passive,1,0
+1485,15,10.4,Passive,1,1
 1486,20,51.4,Promoter,0,1
 1487,34,9.4,Promoter,0,1
 1488,26,22.1,Promoter,0,1
@@ -1515,7 +1515,7 @@ id,tenure,usage,nps,offer,renew
 1514,5,7.5,Detractor,1,0
 1515,15,4.4,Detractor,1,1
 1516,12,8.0,Detractor,1,0
-1517,10,16.8,Passive,1,0
+1517,10,16.8,Passive,1,1
 1518,21,9.8,Passive,0,0
 1519,12,39.8,Promoter,0,1
 1520,20,13.9,Passive,1,1
@@ -1638,7 +1638,7 @@ id,tenure,usage,nps,offer,renew
 1637,13,16.2,Promoter,0,1
 1638,21,22.8,Promoter,0,1
 1639,21,29.6,Promoter,0,1
-1640,3,7.1,Detractor,1,0
+1640,3,7.1,Detractor,1,1
 1641,35,23.2,Promoter,0,1
 1642,63,24.8,Promoter,0,1
 1643,30,18.7,Promoter,0,1
@@ -1649,7 +1649,7 @@ id,tenure,usage,nps,offer,renew
 1648,29,14.7,Promoter,0,1
 1649,29,11.4,Promoter,1,1
 1650,17,31.6,Promoter,0,1
-1651,21,13.5,Detractor,1,0
+1651,21,13.5,Detractor,1,1
 1652,19,29.2,Promoter,0,1
 1653,4,6.8,Detractor,1,0
 1654,18,20.9,Promoter,0,1
@@ -1663,7 +1663,7 @@ id,tenure,usage,nps,offer,renew
 1662,24,5.5,Passive,1,1
 1663,33,7.1,Promoter,1,1
 1664,5,11.9,Passive,1,1
-1665,34,6.0,Passive,1,0
+1665,34,6.0,Passive,1,1
 1666,6,18.5,Promoter,0,1
 1667,31,27.2,Promoter,0,1
 1668,14,10.1,Detractor,1,1
@@ -1678,7 +1678,7 @@ id,tenure,usage,nps,offer,renew
 1677,20,31.6,Promoter,1,1
 1678,10,29.4,Passive,0,1
 1679,19,1.2,Passive,0,1
-1680,12,19.8,Passive,1,0
+1680,12,19.8,Passive,1,1
 1681,34,33.6,Promoter,0,0
 1682,15,36.5,Promoter,0,1
 1683,11,17.1,Passive,0,1
@@ -1753,13 +1753,13 @@ id,tenure,usage,nps,offer,renew
 1752,22,39.5,Promoter,0,1
 1753,14,36.4,Promoter,1,1
 1754,14,8.4,Detractor,1,1
-1755,9,13.6,Passive,1,0
+1755,9,13.6,Passive,1,1
 1756,51,19.4,Passive,1,1
 1757,85,48.1,Promoter,1,1
 1758,44,24.5,Promoter,1,1
 1759,10,23.2,Passive,1,0
 1760,8,5.7,Detractor,1,0
-1761,27,5.7,Passive,1,0
+1761,27,5.7,Passive,1,1
 1762,46,15.5,Promoter,1,1
 1763,19,25.9,Promoter,1,1
 1764,29,14.1,Passive,0,1
@@ -1788,7 +1788,7 @@ id,tenure,usage,nps,offer,renew
 1787,32,6.9,Passive,0,0
 1788,22,24.0,Promoter,0,1
 1789,35,17.6,Passive,0,0
-1790,7,16.7,Detractor,1,0
+1790,7,16.7,Detractor,1,1
 1791,29,19.5,Promoter,0,1
 1792,17,12.1,Passive,1,0
 1793,19,31.5,Promoter,0,1
@@ -1852,7 +1852,7 @@ id,tenure,usage,nps,offer,renew
 1851,42,22.9,Promoter,0,1
 1852,18,18.8,Promoter,0,1
 1853,41,5.4,Promoter,1,1
-1854,17,15.0,Detractor,1,0
+1854,17,15.0,Detractor,1,1
 1855,16,20.9,Promoter,0,1
 1856,40,7.4,Passive,1,1
 1857,8,36.1,Promoter,0,1
@@ -1882,7 +1882,7 @@ id,tenure,usage,nps,offer,renew
 1881,11,12.7,Passive,0,0
 1882,41,14.6,Promoter,0,1
 1883,15,12.4,Passive,0,1
-1884,29,15.3,Passive,1,0
+1884,29,15.3,Passive,1,1
 1885,17,6.4,Detractor,0,0
 1886,12,8.1,Detractor,1,0
 1887,20,30.3,Promoter,0,1
@@ -1958,7 +1958,7 @@ id,tenure,usage,nps,offer,renew
 1957,11,2.6,Detractor,1,0
 1958,33,13.5,Passive,1,1
 1959,33,11.2,Promoter,0,1
-1960,25,3.7,Passive,1,0
+1960,25,3.7,Passive,1,1
 1961,26,53.6,Promoter,0,1
 1962,10,7.9,Detractor,1,0
 1963,54,6.1,Promoter,0,0
@@ -2142,7 +2142,7 @@ id,tenure,usage,nps,offer,renew
 2141,30,16.1,Passive,1,1
 2142,27,12.0,Promoter,0,0
 2143,27,19.5,Passive,0,1
-2144,10,14.6,Passive,1,0
+2144,10,14.6,Passive,1,1
 2145,10,7.1,Detractor,1,0
 2146,25,18.7,Promoter,1,1
 2147,32,12.3,Promoter,0,1
@@ -2160,7 +2160,7 @@ id,tenure,usage,nps,offer,renew
 2159,13,20.8,Detractor,1,0
 2160,40,29.2,Promoter,0,1
 2161,23,30.0,Promoter,1,1
-2162,13,14.3,Passive,1,0
+2162,13,14.3,Passive,1,1
 2163,19,13.3,Passive,0,0
 2164,31,10.9,Passive,0,0
 2165,49,25.1,Promoter,0,1
@@ -2269,7 +2269,7 @@ id,tenure,usage,nps,offer,renew
 2268,16,9.5,Promoter,0,1
 2269,13,14.1,Detractor,1,1
 2270,9,49.6,Promoter,0,1
-2271,30,20.4,Promoter,1,1
+2271,30,20.4,Promoter,1,0
 2272,14,35.9,Promoter,0,1
 2273,44,22.8,Promoter,0,1
 2274,13,29.4,Promoter,0,1
@@ -2335,7 +2335,7 @@ id,tenure,usage,nps,offer,renew
 2334,45,7.0,Detractor,1,1
 2335,22,8.5,Passive,1,1
 2336,87,24.4,Promoter,0,1
-2337,16,24.5,Passive,1,0
+2337,16,24.5,Passive,1,1
 2338,22,8.5,Detractor,1,0
 2339,28,36.3,Promoter,0,1
 2340,23,15.7,Detractor,1,0
@@ -2379,7 +2379,7 @@ id,tenure,usage,nps,offer,renew
 2378,17,34.3,Promoter,0,1
 2379,7,23.0,Passive,0,0
 2380,8,7.0,Detractor,1,0
-2381,6,13.7,Passive,1,0
+2381,6,13.7,Passive,1,1
 2382,22,34.1,Promoter,0,1
 2383,14,6.2,Passive,1,1
 2384,7,19.4,Passive,0,1
@@ -2429,7 +2429,7 @@ id,tenure,usage,nps,offer,renew
 2428,60,23.4,Promoter,0,1
 2429,45,21.3,Promoter,0,1
 2430,63,20.8,Promoter,0,1
-2431,30,13.5,Detractor,1,0
+2431,30,13.5,Detractor,1,1
 2432,10,17.0,Passive,1,1
 2433,27,22.1,Promoter,0,1
 2434,27,12.9,Passive,0,1
@@ -2445,7 +2445,7 @@ id,tenure,usage,nps,offer,renew
 2444,25,33.4,Promoter,0,0
 2445,7,25.5,Promoter,0,0
 2446,8,21.3,Promoter,1,1
-2447,14,37.5,Promoter,1,1
+2447,14,37.5,Promoter,1,0
 2448,24,23.7,Passive,1,1
 2449,16,27.6,Promoter,0,1
 2450,74,11.2,Promoter,0,0
@@ -2492,19 +2492,19 @@ id,tenure,usage,nps,offer,renew
 2491,23,21.8,Promoter,1,1
 2492,30,7.3,Promoter,0,0
 2493,16,28.1,Passive,0,1
-2494,35,31.7,Promoter,1,1
+2494,35,31.7,Promoter,1,0
 2495,46,13.2,Promoter,0,1
 2496,36,9.8,Promoter,1,1
 2497,9,3.3,Detractor,1,0
 2498,12,11.2,Promoter,0,1
 2499,1,5.6,Detractor,1,1
-2500,30,18.6,Passive,1,0
+2500,30,18.6,Passive,1,1
 2501,27,18.1,Promoter,0,1
 2502,6,12.4,Promoter,0,1
 2503,38,11.4,Passive,1,1
 2504,25,13.1,Passive,1,1
 2505,38,22.1,Promoter,0,1
-2506,8,8.2,Passive,1,0
+2506,8,8.2,Passive,1,1
 2507,10,8.0,Passive,0,1
 2508,12,16.7,Detractor,1,0
 2509,16,7.0,Passive,0,1
@@ -2559,7 +2559,7 @@ id,tenure,usage,nps,offer,renew
 2558,35,31.6,Promoter,0,1
 2559,29,27.1,Promoter,0,1
 2560,25,35.7,Promoter,0,1
-2561,27,15.8,Passive,1,0
+2561,27,15.8,Passive,1,1
 2562,45,11.3,Promoter,0,1
 2563,30,30.2,Promoter,0,1
 2564,19,14.3,Promoter,1,1
@@ -2625,7 +2625,7 @@ id,tenure,usage,nps,offer,renew
 2624,8,27.1,Promoter,0,1
 2625,39,23.5,Promoter,0,1
 2626,7,20.4,Passive,1,1
-2627,39,14.6,Passive,1,0
+2627,39,14.6,Passive,1,1
 2628,18,16.4,Passive,1,1
 2629,47,4.1,Passive,0,1
 2630,26,12.0,Passive,0,0
@@ -2696,18 +2696,18 @@ id,tenure,usage,nps,offer,renew
 2695,19,8.6,Passive,1,1
 2696,12,14.3,Passive,0,1
 2697,7,18.7,Passive,0,1
-2698,33,5.9,Detractor,1,0
+2698,33,5.9,Detractor,1,1
 2699,12,23.3,Passive,1,1
 2700,1,14.9,Passive,1,1
-2701,15,5.0,Detractor,1,0
+2701,15,5.0,Detractor,1,1
 2702,38,26.5,Promoter,0,1
-2703,21,6.4,Detractor,1,0
+2703,21,6.4,Detractor,1,1
 2704,18,33.2,Promoter,1,1
 2705,9,7.0,Detractor,0,0
 2706,21,22.0,Promoter,0,1
 2707,7,8.6,Detractor,0,0
 2708,35,31.1,Promoter,0,1
-2709,19,16.6,Detractor,1,0
+2709,19,16.6,Detractor,1,1
 2710,8,18.0,Passive,1,1
 2711,36,13.9,Passive,1,1
 2712,24,12.9,Passive,0,1
@@ -2782,7 +2782,7 @@ id,tenure,usage,nps,offer,renew
 2781,15,6.5,Detractor,1,0
 2782,7,5.4,Detractor,1,1
 2783,11,26.4,Promoter,0,0
-2784,37,12.2,Passive,1,0
+2784,37,12.2,Passive,1,1
 2785,10,7.0,Passive,1,1
 2786,56,13.4,Promoter,0,1
 2787,23,27.4,Promoter,1,1
@@ -2816,7 +2816,7 @@ id,tenure,usage,nps,offer,renew
 2815,47,13.5,Promoter,0,0
 2816,10,27.3,Promoter,0,1
 2817,2,8.4,Passive,1,1
-2818,28,3.8,Passive,1,0
+2818,28,3.8,Passive,1,1
 2819,19,16.1,Passive,0,1
 2820,25,18.2,Promoter,0,1
 2821,5,26.9,Promoter,0,1
@@ -2826,13 +2826,13 @@ id,tenure,usage,nps,offer,renew
 2825,44,16.4,Promoter,0,1
 2826,14,26.2,Promoter,0,1
 2827,50,29.7,Promoter,0,1
-2828,8,4.0,Detractor,1,0
+2828,8,4.0,Detractor,1,1
 2829,13,23.9,Promoter,0,1
 2830,6,70.4,Promoter,0,1
 2831,9,12.1,Passive,1,1
 2832,3,4.3,Passive,0,1
 2833,16,12.7,Passive,1,1
-2834,13,8.0,Detractor,1,0
+2834,13,8.0,Detractor,1,1
 2835,18,19.5,Passive,0,0
 2836,14,14.0,Passive,0,1
 2837,23,15.7,Promoter,0,1
@@ -2864,7 +2864,7 @@ id,tenure,usage,nps,offer,renew
 2863,6,20.0,Passive,1,1
 2864,8,17.7,Passive,1,1
 2865,20,13.2,Detractor,1,1
-2866,16,15.6,Detractor,1,0
+2866,16,15.6,Detractor,1,1
 2867,18,19.2,Promoter,0,1
 2868,16,14.1,Passive,0,1
 2869,55,9.9,Promoter,0,1
@@ -3007,7 +3007,7 @@ id,tenure,usage,nps,offer,renew
 3006,27,11.3,Promoter,0,1
 3007,29,7.5,Passive,0,1
 3008,23,19.0,Promoter,0,1
-3009,14,4.8,Passive,1,0
+3009,14,4.8,Passive,1,1
 3010,10,18.4,Promoter,0,0
 3011,2,18.3,Promoter,0,1
 3012,41,17.0,Promoter,0,1
@@ -3017,7 +3017,7 @@ id,tenure,usage,nps,offer,renew
 3016,14,3.5,Passive,1,0
 3017,47,7.4,Promoter,0,1
 3018,37,22.1,Promoter,0,1
-3019,36,15.0,Passive,1,0
+3019,36,15.0,Passive,1,1
 3020,34,15.8,Promoter,0,1
 3021,9,8.5,Detractor,1,1
 3022,32,20.1,Promoter,0,1
@@ -3052,13 +3052,13 @@ id,tenure,usage,nps,offer,renew
 3051,50,23.7,Promoter,0,1
 3052,28,23.5,Promoter,0,1
 3053,15,14.8,Passive,1,1
-3054,3,10.5,Detractor,1,0
+3054,3,10.5,Detractor,1,1
 3055,16,41.0,Promoter,0,1
 3056,8,14.0,Passive,1,1
 3057,12,24.5,Promoter,0,1
-3058,10,7.0,Detractor,1,0
+3058,10,7.0,Detractor,1,1
 3059,71,17.0,Promoter,0,0
-3060,9,20.2,Detractor,1,0
+3060,9,20.2,Detractor,1,1
 3061,18,53.4,Promoter,0,1
 3062,8,26.9,Promoter,0,1
 3063,34,14.8,Promoter,0,1
@@ -3089,7 +3089,7 @@ id,tenure,usage,nps,offer,renew
 3088,9,59.6,Promoter,0,1
 3089,16,16.2,Passive,0,1
 3090,32,14.9,Passive,1,1
-3091,20,9.9,Passive,1,0
+3091,20,9.9,Passive,1,1
 3092,5,9.8,Detractor,1,0
 3093,75,11.0,Promoter,0,1
 3094,58,5.1,Passive,1,1
@@ -3204,8 +3204,8 @@ id,tenure,usage,nps,offer,renew
 3203,23,4.7,Detractor,1,1
 3204,18,20.8,Promoter,1,1
 3205,5,42.1,Promoter,0,1
-3206,44,4.3,Detractor,1,0
-3207,3,5.5,Detractor,1,0
+3206,44,4.3,Detractor,1,1
+3207,3,5.5,Detractor,1,1
 3208,4,28.5,Passive,1,1
 3209,47,4.9,Detractor,0,1
 3210,22,59.8,Promoter,0,1
@@ -3468,7 +3468,7 @@ id,tenure,usage,nps,offer,renew
 3467,29,34.9,Promoter,1,1
 3468,22,21.3,Passive,1,1
 3469,11,8.6,Passive,1,1
-3470,10,8.4,Detractor,1,0
+3470,10,8.4,Detractor,1,1
 3471,36,4.7,Passive,0,1
 3472,35,40.3,Promoter,1,1
 3473,24,8.8,Detractor,1,0
@@ -3498,7 +3498,7 @@ id,tenure,usage,nps,offer,renew
 3497,11,6.3,Passive,0,0
 3498,7,17.6,Passive,0,1
 3499,5,8.0,Detractor,1,0
-3500,14,15.7,Promoter,1,1
+3500,14,15.7,Promoter,1,0
 3501,39,30.2,Promoter,0,1
 3502,12,13.4,Passive,0,0
 3503,11,9.5,Detractor,0,0
@@ -3540,7 +3540,7 @@ id,tenure,usage,nps,offer,renew
 3539,8,43.9,Promoter,1,1
 3540,44,3.6,Promoter,0,1
 3541,47,30.4,Promoter,0,1
-3542,4,18.0,Passive,1,0
+3542,4,18.0,Passive,1,1
 3543,81,19.7,Promoter,0,1
 3544,32,29.2,Promoter,0,1
 3545,44,28.5,Promoter,1,1
@@ -3566,7 +3566,7 @@ id,tenure,usage,nps,offer,renew
 3565,7,24.1,Passive,0,0
 3566,16,7.8,Detractor,1,0
 3567,32,19.6,Promoter,0,1
-3568,9,18.9,Passive,1,0
+3568,9,18.9,Passive,1,1
 3569,21,2.5,Detractor,1,1
 3570,50,11.7,Promoter,0,1
 3571,25,54.4,Promoter,0,1
@@ -3578,7 +3578,7 @@ id,tenure,usage,nps,offer,renew
 3577,3,18.3,Detractor,0,1
 3578,30,19.5,Promoter,0,0
 3579,11,12.5,Detractor,1,1
-3580,3,17.9,Passive,1,0
+3580,3,17.9,Passive,1,1
 3581,42,41.7,Promoter,0,1
 3582,4,6.0,Detractor,1,1
 3583,46,8.9,Promoter,0,1
@@ -3728,11 +3728,11 @@ id,tenure,usage,nps,offer,renew
 3727,6,13.9,Passive,0,0
 3728,29,14.5,Promoter,0,1
 3729,7,14.1,Detractor,1,0
-3730,27,15.1,Passive,1,0
+3730,27,15.1,Passive,1,1
 3731,12,19.8,Detractor,1,1
 3732,64,22.3,Promoter,0,1
 3733,8,12.9,Detractor,1,0
-3734,32,13.3,Passive,1,0
+3734,32,13.3,Passive,1,1
 3735,17,20.3,Passive,0,0
 3736,17,24.1,Promoter,0,1
 3737,36,9.9,Promoter,0,1
@@ -3761,7 +3761,7 @@ id,tenure,usage,nps,offer,renew
 3760,18,18.9,Promoter,0,1
 3761,9,26.8,Passive,0,1
 3762,12,13.0,Promoter,0,1
-3763,15,10.1,Detractor,1,0
+3763,15,10.1,Detractor,1,1
 3764,24,31.7,Promoter,0,1
 3765,14,12.7,Detractor,1,1
 3766,9,29.4,Promoter,0,1
@@ -3799,10 +3799,10 @@ id,tenure,usage,nps,offer,renew
 3798,33,3.9,Passive,1,1
 3799,15,36.6,Promoter,0,1
 3800,13,23.4,Promoter,0,1
-3801,37,9.4,Promoter,1,1
+3801,37,9.4,Promoter,1,0
 3802,29,21.4,Passive,0,1
 3803,6,15.0,Detractor,1,0
-3804,17,14.7,Detractor,1,0
+3804,17,14.7,Detractor,1,1
 3805,5,19.8,Passive,0,0
 3806,31,19.4,Promoter,1,0
 3807,46,24.7,Promoter,0,1
@@ -3837,7 +3837,7 @@ id,tenure,usage,nps,offer,renew
 3836,45,10.9,Promoter,0,1
 3837,22,20.2,Passive,0,0
 3838,63,3.4,Promoter,0,1
-3839,41,14.7,Promoter,1,1
+3839,41,14.7,Promoter,1,0
 3840,14,49.7,Promoter,0,1
 3841,47,17.0,Promoter,0,1
 3842,29,28.0,Promoter,0,1
@@ -3846,7 +3846,7 @@ id,tenure,usage,nps,offer,renew
 3845,23,15.4,Passive,0,0
 3846,20,17.5,Promoter,0,1
 3847,32,18.3,Promoter,1,1
-3848,10,3.9,Detractor,1,0
+3848,10,3.9,Detractor,1,1
 3849,60,2.5,Promoter,0,1
 3850,53,27.8,Promoter,1,1
 3851,22,2.5,Detractor,0,0
@@ -3886,7 +3886,7 @@ id,tenure,usage,nps,offer,renew
 3885,36,31.5,Promoter,1,1
 3886,33,14.3,Promoter,1,1
 3887,26,18.4,Passive,1,1
-3888,10,13.3,Passive,1,0
+3888,10,13.3,Passive,1,1
 3889,24,29.0,Promoter,0,1
 3890,23,20.5,Passive,1,1
 3891,7,5.8,Detractor,1,0
@@ -3955,13 +3955,13 @@ id,tenure,usage,nps,offer,renew
 3954,33,15.1,Passive,1,1
 3955,18,30.7,Promoter,0,1
 3956,27,22.4,Promoter,0,1
-3957,50,15.0,Promoter,1,1
+3957,50,15.0,Promoter,1,0
 3958,10,3.0,Detractor,1,0
 3959,3,11.9,Detractor,1,0
 3960,16,17.9,Passive,1,1
 3961,48,16.6,Passive,1,1
 3962,17,11.6,Passive,0,0
-3963,31,8.4,Passive,1,0
+3963,31,8.4,Passive,1,1
 3964,41,19.0,Promoter,0,1
 3965,20,32.1,Promoter,0,1
 3966,6,9.4,Passive,1,1
@@ -4015,7 +4015,7 @@ id,tenure,usage,nps,offer,renew
 4014,42,9.0,Promoter,0,1
 4015,9,11.2,Detractor,1,1
 4016,1,18.0,Passive,1,1
-4017,37,5.3,Detractor,1,0
+4017,37,5.3,Detractor,1,1
 4018,6,11.5,Detractor,1,0
 4019,13,7.4,Detractor,1,0
 4020,5,14.6,Detractor,1,1
@@ -4126,12 +4126,12 @@ id,tenure,usage,nps,offer,renew
 4125,7,7.9,Passive,0,0
 4126,20,9.1,Passive,1,1
 4127,14,13.4,Passive,0,0
-4128,13,10.2,Detractor,1,0
+4128,13,10.2,Detractor,1,1
 4129,16,43.9,Promoter,0,1
 4130,21,22.7,Promoter,0,1
 4131,25,28.4,Promoter,1,1
 4132,14,23.3,Detractor,1,1
-4133,20,25.4,Passive,1,0
+4133,20,25.4,Passive,1,1
 4134,20,16.7,Promoter,0,1
 4135,29,7.4,Passive,0,1
 4136,7,14.3,Passive,1,0
@@ -4161,7 +4161,7 @@ id,tenure,usage,nps,offer,renew
 4160,31,13.0,Promoter,0,1
 4161,65,16.9,Promoter,1,1
 4162,3,6.7,Detractor,0,0
-4163,14,17.8,Passive,1,0
+4163,14,17.8,Passive,1,1
 4164,41,9.9,Passive,1,1
 4165,24,24.4,Promoter,0,1
 4166,41,19.4,Promoter,0,1
@@ -4171,12 +4171,12 @@ id,tenure,usage,nps,offer,renew
 4170,6,32.3,Promoter,0,1
 4171,6,11.1,Promoter,0,1
 4172,28,2.3,Passive,1,1
-4173,3,8.2,Detractor,1,0
+4173,3,8.2,Detractor,1,1
 4174,23,16.8,Promoter,0,0
 4175,30,18.5,Promoter,1,1
 4176,3,2.4,Detractor,0,0
 4177,23,34.1,Promoter,0,1
-4178,5,21.6,Passive,1,0
+4178,5,21.6,Passive,1,1
 4179,16,23.0,Passive,1,1
 4180,9,5.5,Passive,0,1
 4181,34,26.5,Promoter,0,1
@@ -4348,7 +4348,7 @@ id,tenure,usage,nps,offer,renew
 4347,13,38.9,Promoter,0,1
 4348,15,21.9,Detractor,1,1
 4349,35,10.9,Promoter,0,0
-4350,7,10.6,Detractor,1,0
+4350,7,10.6,Detractor,1,1
 4351,13,8.9,Detractor,1,1
 4352,27,12.1,Passive,0,1
 4353,26,15.0,Promoter,0,1
@@ -4388,7 +4388,7 @@ id,tenure,usage,nps,offer,renew
 4387,20,8.3,Promoter,0,1
 4388,14,16.5,Passive,1,1
 4389,24,17.8,Promoter,0,1
-4390,31,10.5,Passive,1,0
+4390,31,10.5,Passive,1,1
 4391,8,9.5,Detractor,1,0
 4392,14,30.6,Promoter,0,1
 4393,38,10.8,Detractor,1,0
@@ -4429,7 +4429,7 @@ id,tenure,usage,nps,offer,renew
 4428,66,8.3,Promoter,0,1
 4429,7,11.1,Detractor,1,0
 4430,38,7.3,Promoter,0,1
-4431,8,11.2,Detractor,1,0
+4431,8,11.2,Detractor,1,1
 4432,18,13.3,Passive,0,1
 4433,17,14.6,Passive,0,1
 4434,43,13.7,Promoter,0,1
@@ -4463,7 +4463,7 @@ id,tenure,usage,nps,offer,renew
 4462,17,5.9,Passive,0,0
 4463,16,10.2,Detractor,1,1
 4464,11,13.8,Detractor,1,1
-4465,19,19.2,Promoter,1,1
+4465,19,19.2,Promoter,1,0
 4466,24,22.1,Promoter,1,0
 4467,17,14.6,Detractor,1,0
 4468,25,13.6,Passive,0,1
@@ -4487,7 +4487,7 @@ id,tenure,usage,nps,offer,renew
 4486,37,14.0,Promoter,0,1
 4487,7,23.3,Promoter,0,1
 4488,33,11.8,Promoter,0,1
-4489,40,16.9,Passive,1,0
+4489,40,16.9,Passive,1,1
 4490,32,32.0,Promoter,0,1
 4491,32,7.9,Promoter,0,1
 4492,9,15.8,Passive,0,0
@@ -4507,7 +4507,7 @@ id,tenure,usage,nps,offer,renew
 4506,32,8.9,Promoter,0,1
 4507,6,49.2,Promoter,0,1
 4508,16,30.0,Promoter,0,1
-4509,19,19.4,Passive,1,0
+4509,19,19.4,Passive,1,1
 4510,9,24.1,Passive,1,1
 4511,3,24.7,Promoter,0,1
 4512,21,21.9,Promoter,0,1
@@ -4527,7 +4527,7 @@ id,tenure,usage,nps,offer,renew
 4526,13,19.0,Promoter,0,1
 4527,11,9.0,Detractor,0,1
 4528,46,21.4,Promoter,0,1
-4529,17,35.0,Promoter,1,1
+4529,17,35.0,Promoter,1,0
 4530,38,24.5,Promoter,1,1
 4531,10,23.3,Passive,1,1
 4532,27,24.8,Promoter,0,1
@@ -4541,7 +4541,7 @@ id,tenure,usage,nps,offer,renew
 4540,36,13.4,Promoter,0,1
 4541,50,26.0,Promoter,0,1
 4542,55,7.6,Promoter,0,1
-4543,33,20.7,Promoter,1,1
+4543,33,20.7,Promoter,1,0
 4544,14,19.2,Detractor,1,1
 4545,28,23.0,Promoter,0,1
 4546,16,8.3,Promoter,0,1
@@ -4551,7 +4551,7 @@ id,tenure,usage,nps,offer,renew
 4550,7,13.4,Passive,1,0
 4551,25,8.4,Passive,1,1
 4552,18,11.2,Passive,1,1
-4553,26,16.3,Passive,1,0
+4553,26,16.3,Passive,1,1
 4554,7,10.0,Detractor,1,0
 4555,8,32.9,Promoter,1,1
 4556,12,40.4,Promoter,0,1
@@ -4616,7 +4616,7 @@ id,tenure,usage,nps,offer,renew
 4615,20,9.2,Detractor,1,1
 4616,48,15.1,Promoter,0,1
 4617,19,17.8,Passive,0,1
-4618,17,14.8,Passive,1,0
+4618,17,14.8,Passive,1,1
 4619,56,10.8,Promoter,0,1
 4620,8,6.6,Detractor,1,0
 4621,14,34.0,Promoter,1,1
@@ -4734,7 +4734,7 @@ id,tenure,usage,nps,offer,renew
 4733,13,14.7,Detractor,1,0
 4734,19,36.3,Promoter,1,1
 4735,21,22.6,Promoter,0,1
-4736,10,13.1,Passive,1,0
+4736,10,13.1,Passive,1,1
 4737,14,29.2,Promoter,0,1
 4738,10,24.6,Promoter,0,1
 4739,7,33.2,Promoter,0,1
@@ -4838,7 +4838,7 @@ id,tenure,usage,nps,offer,renew
 4837,20,6.7,Detractor,1,1
 4838,15,13.9,Passive,0,0
 4839,2,16.3,Detractor,1,1
-4840,35,7.9,Passive,1,0
+4840,35,7.9,Passive,1,1
 4841,12,38.1,Promoter,0,1
 4842,41,29.9,Promoter,0,1
 4843,30,17.0,Passive,0,0
@@ -4876,7 +4876,7 @@ id,tenure,usage,nps,offer,renew
 4875,39,29.3,Promoter,0,1
 4876,25,2.7,Detractor,1,1
 4877,7,11.6,Passive,0,0
-4878,5,13.3,Detractor,1,0
+4878,5,13.3,Detractor,1,1
 4879,22,15.3,Detractor,1,1
 4880,34,7.8,Passive,1,1
 4881,24,17.2,Promoter,0,0
@@ -4892,7 +4892,7 @@ id,tenure,usage,nps,offer,renew
 4891,120,11.8,Promoter,0,1
 4892,32,11.1,Detractor,1,1
 4893,47,6.6,Passive,0,1
-4894,23,14.6,Passive,1,0
+4894,23,14.6,Passive,1,1
 4895,8,13.3,Passive,1,1
 4896,49,19.6,Promoter,0,0
 4897,29,32.4,Promoter,0,1
@@ -4975,7 +4975,7 @@ id,tenure,usage,nps,offer,renew
 4974,24,42.9,Promoter,0,1
 4975,38,15.9,Promoter,0,0
 4976,20,7.8,Passive,1,1
-4977,19,13.6,Detractor,1,0
+4977,19,13.6,Detractor,1,1
 4978,27,23.8,Promoter,1,0
 4979,15,38.6,Promoter,0,1
 4980,21,43.4,Promoter,1,1
@@ -4992,7 +4992,7 @@ id,tenure,usage,nps,offer,renew
 4991,28,7.5,Passive,0,1
 4992,16,19.1,Passive,0,1
 4993,57,32.5,Promoter,1,1
-4994,6,16.5,Passive,1,0
+4994,6,16.5,Passive,1,1
 4995,14,5.7,Detractor,1,1
 4996,34,13.5,Promoter,0,1
 4997,20,14.2,Promoter,0,1
@@ -5032,7 +5032,7 @@ id,tenure,usage,nps,offer,renew
 5031,64,9.1,Promoter,0,0
 5032,22,11.9,Detractor,1,0
 5033,19,29.0,Promoter,0,1
-5034,1,12.0,Detractor,1,0
+5034,1,12.0,Detractor,1,1
 5035,36,16.8,Promoter,0,1
 5036,13,8.4,Detractor,0,0
 5037,3,49.4,Promoter,1,1
@@ -5056,14 +5056,14 @@ id,tenure,usage,nps,offer,renew
 5055,15,10.5,Detractor,1,1
 5056,18,8.2,Detractor,1,0
 5057,30,38.1,Promoter,0,1
-5058,37,11.7,Passive,1,0
+5058,37,11.7,Passive,1,1
 5059,28,5.4,Detractor,1,0
 5060,21,17.0,Passive,1,1
 5061,19,4.1,Passive,0,1
 5062,8,19.1,Promoter,0,1
 5063,22,50.0,Promoter,0,1
 5064,13,38.7,Promoter,0,1
-5065,13,28.0,Passive,1,0
+5065,13,28.0,Passive,1,1
 5066,39,6.4,Passive,0,1
 5067,68,19.8,Promoter,0,1
 5068,11,22.7,Passive,1,1
@@ -5083,7 +5083,7 @@ id,tenure,usage,nps,offer,renew
 5082,8,6.1,Detractor,1,0
 5083,12,3.0,Detractor,1,0
 5084,23,27.5,Promoter,0,0
-5085,21,14.4,Passive,1,0
+5085,21,14.4,Passive,1,1
 5086,17,25.9,Promoter,1,1
 5087,15,17.5,Passive,0,1
 5088,37,18.5,Promoter,0,1
@@ -5124,7 +5124,7 @@ id,tenure,usage,nps,offer,renew
 5123,4,4.4,Detractor,1,0
 5124,99,13.4,Promoter,0,1
 5125,3,29.6,Passive,1,1
-5126,18,10.6,Detractor,1,0
+5126,18,10.6,Detractor,1,1
 5127,46,16.8,Promoter,0,1
 5128,19,21.2,Passive,1,1
 5129,18,25.2,Passive,1,1
@@ -5137,7 +5137,7 @@ id,tenure,usage,nps,offer,renew
 5136,37,26.3,Promoter,0,1
 5137,21,16.2,Promoter,0,1
 5138,7,9.5,Passive,1,1
-5139,19,22.1,Passive,1,0
+5139,19,22.1,Passive,1,1
 5140,51,16.4,Promoter,0,1
 5141,11,10.4,Passive,1,1
 5142,31,23.8,Promoter,0,1
@@ -5157,7 +5157,7 @@ id,tenure,usage,nps,offer,renew
 5156,7,8.2,Passive,1,1
 5157,5,19.9,Detractor,1,0
 5158,28,9.7,Detractor,0,0
-5159,5,22.7,Passive,1,0
+5159,5,22.7,Passive,1,1
 5160,21,20.3,Promoter,0,1
 5161,38,3.9,Passive,0,0
 5162,23,12.1,Passive,1,1
@@ -5183,12 +5183,12 @@ id,tenure,usage,nps,offer,renew
 5182,10,21.2,Passive,1,1
 5183,24,12.5,Promoter,0,1
 5184,89,20.0,Promoter,0,1
-5185,9,8.3,Detractor,1,0
+5185,9,8.3,Detractor,1,1
 5186,9,17.4,Detractor,1,1
 5187,1,14.9,Detractor,1,0
 5188,17,7.7,Promoter,0,1
 5189,40,27.1,Promoter,0,1
-5190,20,7.3,Passive,1,0
+5190,20,7.3,Passive,1,1
 5191,9,18.2,Promoter,0,1
 5192,15,16.4,Passive,0,1
 5193,16,10.9,Passive,0,1
@@ -5203,7 +5203,7 @@ id,tenure,usage,nps,offer,renew
 5202,54,22.8,Promoter,0,1
 5203,34,16.6,Promoter,0,1
 5204,15,19.9,Passive,1,1
-5205,8,12.2,Detractor,1,0
+5205,8,12.2,Detractor,1,1
 5206,16,8.1,Passive,0,1
 5207,9,45.1,Promoter,1,1
 5208,50,25.1,Promoter,1,1
@@ -5221,7 +5221,7 @@ id,tenure,usage,nps,offer,renew
 5220,38,5.6,Passive,0,0
 5221,52,2.7,Passive,1,1
 5222,32,28.4,Promoter,0,1
-5223,22,3.1,Detractor,1,0
+5223,22,3.1,Detractor,1,1
 5224,19,48.3,Promoter,1,1
 5225,32,22.8,Promoter,0,1
 5226,12,16.8,Promoter,1,1
@@ -5240,7 +5240,7 @@ id,tenure,usage,nps,offer,renew
 5239,15,10.1,Passive,1,1
 5240,27,10.4,Promoter,0,0
 5241,40,16.7,Promoter,0,1
-5242,27,10.0,Promoter,1,1
+5242,27,10.0,Promoter,1,0
 5243,28,21.2,Promoter,0,1
 5244,8,32.2,Promoter,0,1
 5245,13,21.0,Detractor,1,1
@@ -5286,7 +5286,7 @@ id,tenure,usage,nps,offer,renew
 5285,11,22.7,Detractor,1,0
 5286,10,12.9,Promoter,0,1
 5287,14,30.4,Promoter,0,1
-5288,20,38.9,Promoter,1,1
+5288,20,38.9,Promoter,1,0
 5289,15,31.0,Promoter,0,1
 5290,19,6.9,Detractor,1,1
 5291,35,14.0,Promoter,0,1
@@ -5345,7 +5345,7 @@ id,tenure,usage,nps,offer,renew
 5344,16,20.5,Promoter,0,0
 5345,15,14.8,Promoter,0,1
 5346,19,33.8,Promoter,0,1
-5347,10,5.7,Detractor,1,0
+5347,10,5.7,Detractor,1,1
 5348,4,4.0,Detractor,1,0
 5349,20,17.0,Passive,0,0
 5350,32,5.9,Detractor,1,0
@@ -5463,7 +5463,7 @@ id,tenure,usage,nps,offer,renew
 5462,41,10.4,Promoter,0,0
 5463,29,15.1,Promoter,0,1
 5464,14,19.4,Promoter,0,0
-5465,30,4.7,Passive,1,0
+5465,30,4.7,Passive,1,1
 5466,5,7.7,Detractor,1,0
 5467,3,16.0,Passive,1,1
 5468,11,37.8,Promoter,0,1
@@ -5505,7 +5505,7 @@ id,tenure,usage,nps,offer,renew
 5504,39,13.7,Promoter,0,1
 5505,31,11.5,Promoter,0,1
 5506,14,15.8,Detractor,1,0
-5507,11,15.4,Detractor,1,0
+5507,11,15.4,Detractor,1,1
 5508,33,8.8,Passive,1,0
 5509,8,30.5,Passive,1,1
 5510,42,10.7,Promoter,1,0
@@ -5515,7 +5515,7 @@ id,tenure,usage,nps,offer,renew
 5514,9,14.6,Detractor,1,1
 5515,20,19.0,Passive,0,1
 5516,12,44.3,Promoter,0,1
-5517,2,21.5,Passive,1,0
+5517,2,21.5,Passive,1,1
 5518,23,15.9,Passive,1,1
 5519,10,15.8,Detractor,1,1
 5520,17,21.3,Promoter,0,1
@@ -5550,7 +5550,7 @@ id,tenure,usage,nps,offer,renew
 5549,31,9.7,Detractor,1,0
 5550,12,28.5,Promoter,0,1
 5551,2,11.9,Detractor,1,0
-5552,30,19.8,Promoter,1,1
+5552,30,19.8,Promoter,1,0
 5553,34,44.8,Promoter,0,1
 5554,2,5.1,Detractor,0,0
 5555,18,7.3,Detractor,1,0
@@ -5569,7 +5569,7 @@ id,tenure,usage,nps,offer,renew
 5568,17,12.3,Detractor,1,0
 5569,11,24.0,Promoter,0,1
 5570,55,7.9,Promoter,1,1
-5571,7,21.7,Detractor,1,0
+5571,7,21.7,Detractor,1,1
 5572,22,10.4,Detractor,1,1
 5573,30,40.4,Promoter,0,1
 5574,20,25.9,Promoter,0,1
@@ -5598,7 +5598,7 @@ id,tenure,usage,nps,offer,renew
 5597,10,10.0,Passive,0,0
 5598,24,19.0,Promoter,0,1
 5599,44,6.8,Promoter,0,1
-5600,27,15.1,Detractor,1,0
+5600,27,15.1,Detractor,1,1
 5601,10,48.1,Promoter,0,1
 5602,42,19.4,Passive,0,1
 5603,21,4.2,Detractor,1,0
@@ -5730,7 +5730,7 @@ id,tenure,usage,nps,offer,renew
 5729,5,18.3,Detractor,0,0
 5730,9,18.8,Passive,1,1
 5731,9,15.9,Passive,0,0
-5732,28,16.7,Passive,1,0
+5732,28,16.7,Passive,1,1
 5733,36,12.6,Promoter,0,1
 5734,16,29.8,Promoter,0,1
 5735,5,5.8,Detractor,1,1
@@ -5782,7 +5782,7 @@ id,tenure,usage,nps,offer,renew
 5781,13,9.4,Passive,1,1
 5782,67,11.2,Promoter,1,0
 5783,9,22.4,Passive,1,1
-5784,66,30.4,Promoter,1,1
+5784,66,30.4,Promoter,1,0
 5785,44,13.4,Promoter,0,1
 5786,32,30.4,Promoter,1,1
 5787,56,25.7,Promoter,0,1
@@ -5814,7 +5814,7 @@ id,tenure,usage,nps,offer,renew
 5813,12,44.2,Promoter,0,1
 5814,43,31.1,Promoter,0,1
 5815,18,9.2,Passive,0,1
-5816,29,19.4,Passive,1,0
+5816,29,19.4,Passive,1,1
 5817,5,36.9,Promoter,0,1
 5818,12,7.1,Detractor,1,1
 5819,24,11.0,Detractor,1,1
@@ -5822,7 +5822,7 @@ id,tenure,usage,nps,offer,renew
 5821,28,21.1,Promoter,1,1
 5822,60,28.7,Promoter,0,1
 5823,30,13.0,Promoter,0,1
-5824,24,14.7,Detractor,1,0
+5824,24,14.7,Detractor,1,1
 5825,34,15.5,Promoter,0,0
 5826,35,29.5,Promoter,0,1
 5827,11,10.7,Passive,1,0
@@ -5867,7 +5867,7 @@ id,tenure,usage,nps,offer,renew
 5866,5,32.3,Promoter,0,1
 5867,18,29.5,Promoter,0,1
 5868,7,28.1,Passive,1,1
-5869,20,15.0,Passive,1,0
+5869,20,15.0,Passive,1,1
 5870,6,16.8,Passive,1,1
 5871,84,21.3,Promoter,1,1
 5872,11,17.4,Promoter,0,1
@@ -5943,7 +5943,7 @@ id,tenure,usage,nps,offer,renew
 5942,14,13.1,Passive,1,1
 5943,10,13.4,Detractor,1,0
 5944,12,23.7,Passive,1,1
-5945,30,13.3,Passive,1,0
+5945,30,13.3,Passive,1,1
 5946,26,17.4,Promoter,1,1
 5947,20,18.4,Passive,1,1
 5948,22,18.8,Passive,1,0
@@ -5963,7 +5963,7 @@ id,tenure,usage,nps,offer,renew
 5962,40,22.9,Promoter,0,1
 5963,3,10.4,Detractor,1,0
 5964,24,20.9,Promoter,0,1
-5965,34,15.1,Passive,1,0
+5965,34,15.1,Passive,1,1
 5966,16,12.3,Detractor,1,0
 5967,22,22.6,Promoter,0,0
 5968,15,39.5,Promoter,0,1
@@ -6085,7 +6085,7 @@ id,tenure,usage,nps,offer,renew
 6084,14,31.5,Passive,1,1
 6085,1,25.4,Promoter,0,1
 6086,21,21.3,Promoter,0,1
-6087,20,8.8,Passive,1,0
+6087,20,8.8,Passive,1,1
 6088,5,14.2,Detractor,1,0
 6089,36,9.8,Detractor,1,1
 6090,16,17.4,Detractor,1,0
@@ -6095,7 +6095,7 @@ id,tenure,usage,nps,offer,renew
 6094,7,12.8,Passive,0,1
 6095,22,12.1,Promoter,0,1
 6096,21,14.6,Promoter,0,0
-6097,21,21.2,Passive,1,0
+6097,21,21.2,Passive,1,1
 6098,49,38.7,Promoter,0,1
 6099,25,19.6,Promoter,0,1
 6100,82,21.9,Promoter,0,1
@@ -6106,7 +6106,7 @@ id,tenure,usage,nps,offer,renew
 6105,8,6.8,Detractor,1,0
 6106,18,19.6,Passive,0,0
 6107,3,24.8,Passive,0,1
-6108,43,9.5,Passive,1,0
+6108,43,9.5,Passive,1,1
 6109,30,26.5,Promoter,0,1
 6110,15,7.9,Passive,1,1
 6111,22,18.6,Passive,0,1
@@ -6292,7 +6292,7 @@ id,tenure,usage,nps,offer,renew
 6291,40,24.7,Promoter,0,1
 6292,4,12.2,Passive,0,0
 6293,27,16.5,Promoter,1,0
-6294,24,10.1,Detractor,1,0
+6294,24,10.1,Detractor,1,1
 6295,7,1.2,Detractor,1,0
 6296,15,16.1,Passive,0,1
 6297,17,3.6,Detractor,1,0
@@ -6444,7 +6444,7 @@ id,tenure,usage,nps,offer,renew
 6443,27,30.5,Promoter,1,1
 6444,2,13.3,Passive,0,1
 6445,34,15.1,Passive,1,0
-6446,4,24.2,Passive,1,0
+6446,4,24.2,Passive,1,1
 6447,17,19.5,Promoter,0,1
 6448,23,32.5,Promoter,0,1
 6449,29,44.3,Promoter,1,1
@@ -6526,7 +6526,7 @@ id,tenure,usage,nps,offer,renew
 6525,27,8.0,Passive,1,0
 6526,13,23.9,Passive,1,1
 6527,21,24.3,Promoter,1,1
-6528,20,7.7,Detractor,1,0
+6528,20,7.7,Detractor,1,1
 6529,14,30.6,Promoter,1,1
 6530,43,12.5,Promoter,0,1
 6531,33,27.9,Promoter,0,1
@@ -6541,8 +6541,8 @@ id,tenure,usage,nps,offer,renew
 6540,43,38.5,Promoter,0,1
 6541,38,38.7,Promoter,0,1
 6542,31,17.4,Promoter,1,1
-6543,14,23.6,Passive,1,0
-6544,22,6.2,Detractor,1,0
+6543,14,23.6,Passive,1,1
+6544,22,6.2,Detractor,1,1
 6545,35,9.6,Promoter,0,1
 6546,16,14.4,Passive,0,0
 6547,5,11.7,Passive,0,1
@@ -6551,7 +6551,7 @@ id,tenure,usage,nps,offer,renew
 6550,32,7.9,Passive,1,1
 6551,26,25.4,Promoter,0,1
 6552,31,6.3,Detractor,1,1
-6553,17,9.0,Detractor,1,0
+6553,17,9.0,Detractor,1,1
 6554,39,5.9,Passive,0,1
 6555,27,29.6,Promoter,0,1
 6556,39,20.6,Promoter,0,1
@@ -6566,7 +6566,7 @@ id,tenure,usage,nps,offer,renew
 6565,23,9.8,Passive,0,1
 6566,10,4.7,Detractor,0,0
 6567,10,31.4,Promoter,0,1
-6568,37,11.3,Detractor,1,0
+6568,37,11.3,Detractor,1,1
 6569,6,20.7,Passive,1,1
 6570,71,33.8,Promoter,0,1
 6571,17,14.9,Passive,1,1
@@ -6600,7 +6600,7 @@ id,tenure,usage,nps,offer,renew
 6599,16,12.8,Passive,1,1
 6600,18,38.0,Promoter,1,1
 6601,64,14.1,Promoter,0,1
-6602,28,17.8,Promoter,1,1
+6602,28,17.8,Promoter,1,0
 6603,13,6.6,Detractor,1,0
 6604,7,9.5,Promoter,0,1
 6605,48,13.3,Promoter,0,1
@@ -6636,7 +6636,7 @@ id,tenure,usage,nps,offer,renew
 6635,22,5.4,Passive,0,1
 6636,3,15.8,Detractor,1,1
 6637,62,11.0,Promoter,0,0
-6638,14,18.8,Passive,1,0
+6638,14,18.8,Passive,1,1
 6639,42,25.2,Promoter,0,1
 6640,19,18.9,Passive,0,1
 6641,4,7.2,Passive,0,0
@@ -6652,9 +6652,9 @@ id,tenure,usage,nps,offer,renew
 6651,10,18.2,Passive,0,1
 6652,48,19.3,Promoter,1,1
 6653,15,10.6,Passive,1,1
-6654,6,9.9,Detractor,1,0
+6654,6,9.9,Detractor,1,1
 6655,15,35.6,Promoter,1,1
-6656,33,18.6,Passive,1,0
+6656,33,18.6,Passive,1,1
 6657,19,14.9,Promoter,0,1
 6658,35,7.6,Passive,0,1
 6659,22,10.5,Passive,0,0
@@ -6685,7 +6685,7 @@ id,tenure,usage,nps,offer,renew
 6684,15,15.7,Promoter,0,1
 6685,35,20.4,Promoter,0,1
 6686,38,6.9,Promoter,0,1
-6687,19,10.7,Passive,1,0
+6687,19,10.7,Passive,1,1
 6688,23,16.9,Passive,1,1
 6689,13,12.9,Passive,1,1
 6690,53,9.8,Promoter,0,1
@@ -6747,10 +6747,10 @@ id,tenure,usage,nps,offer,renew
 6746,17,19.6,Detractor,1,0
 6747,45,9.4,Detractor,1,0
 6748,9,18.5,Detractor,1,1
-6749,24,1.1,Passive,1,0
+6749,24,1.1,Passive,1,1
 6750,10,11.1,Detractor,0,1
 6751,26,10.5,Promoter,0,1
-6752,14,25.0,Passive,1,0
+6752,14,25.0,Passive,1,1
 6753,21,5.1,Detractor,1,1
 6754,85,15.9,Promoter,0,1
 6755,27,16.0,Promoter,0,1
@@ -6798,7 +6798,7 @@ id,tenure,usage,nps,offer,renew
 6797,63,37.2,Promoter,0,0
 6798,20,23.4,Promoter,0,1
 6799,26,15.5,Promoter,1,1
-6800,13,11.6,Detractor,1,0
+6800,13,11.6,Detractor,1,1
 6801,33,38.3,Promoter,0,1
 6802,13,20.7,Passive,0,1
 6803,13,23.0,Promoter,0,1
@@ -6842,7 +6842,7 @@ id,tenure,usage,nps,offer,renew
 6841,37,17.8,Promoter,0,1
 6842,40,27.9,Promoter,0,1
 6843,43,15.1,Passive,1,1
-6844,21,22.5,Passive,1,0
+6844,21,22.5,Passive,1,1
 6845,22,21.8,Passive,0,1
 6846,47,18.5,Promoter,0,1
 6847,7,10.2,Detractor,1,1
@@ -6865,7 +6865,7 @@ id,tenure,usage,nps,offer,renew
 6864,47,44.0,Promoter,0,1
 6865,8,6.9,Detractor,1,0
 6866,21,8.2,Passive,1,1
-6867,34,8.1,Promoter,1,1
+6867,34,8.1,Promoter,1,0
 6868,14,11.6,Promoter,0,1
 6869,21,23.1,Promoter,0,0
 6870,5,15.9,Passive,1,1
@@ -6889,7 +6889,7 @@ id,tenure,usage,nps,offer,renew
 6888,6,2.6,Detractor,1,0
 6889,5,11.3,Passive,1,1
 6890,20,13.0,Passive,1,1
-6891,14,8.1,Passive,1,0
+6891,14,8.1,Passive,1,1
 6892,6,9.0,Passive,0,1
 6893,50,8.5,Promoter,0,1
 6894,12,13.2,Detractor,1,1
@@ -6905,7 +6905,7 @@ id,tenure,usage,nps,offer,renew
 6904,23,13.9,Passive,0,1
 6905,6,5.9,Detractor,1,1
 6906,4,43.6,Promoter,0,1
-6907,9,14.1,Passive,1,0
+6907,9,14.1,Passive,1,1
 6908,32,10.7,Promoter,0,1
 6909,6,8.5,Detractor,1,0
 6910,15,17.3,Detractor,0,0
@@ -6979,7 +6979,7 @@ id,tenure,usage,nps,offer,renew
 6978,20,27.8,Promoter,0,1
 6979,41,48.3,Promoter,1,1
 6980,44,18.3,Promoter,0,1
-6981,55,19.5,Promoter,1,1
+6981,55,19.5,Promoter,1,0
 6982,34,28.4,Promoter,0,1
 6983,45,22.7,Promoter,0,1
 6984,51,15.1,Promoter,1,1
@@ -7014,12 +7014,12 @@ id,tenure,usage,nps,offer,renew
 7013,38,16.4,Promoter,0,1
 7014,48,31.4,Promoter,0,1
 7015,12,7.7,Passive,1,1
-7016,5,4.3,Detractor,1,0
+7016,5,4.3,Detractor,1,1
 7017,10,22.8,Promoter,0,1
 7018,36,29.6,Promoter,0,0
 7019,41,20.6,Promoter,0,1
 7020,24,6.7,Passive,0,0
-7021,10,14.0,Detractor,1,0
+7021,10,14.0,Detractor,1,1
 7022,12,17.4,Promoter,0,1
 7023,41,8.9,Promoter,0,1
 7024,20,11.6,Detractor,1,0
@@ -7096,7 +7096,7 @@ id,tenure,usage,nps,offer,renew
 7095,11,7.8,Passive,1,1
 7096,41,28.9,Promoter,0,1
 7097,4,1.2,Detractor,1,0
-7098,26,12.4,Passive,1,0
+7098,26,12.4,Passive,1,1
 7099,6,13.4,Detractor,1,0
 7100,8,30.0,Promoter,0,1
 7101,30,11.6,Promoter,0,1
@@ -7118,7 +7118,7 @@ id,tenure,usage,nps,offer,renew
 7117,30,22.9,Promoter,1,1
 7118,12,13.5,Detractor,1,0
 7119,8,17.8,Passive,1,1
-7120,14,11.6,Detractor,1,0
+7120,14,11.6,Detractor,1,1
 7121,25,24.5,Promoter,0,1
 7122,57,16.8,Promoter,0,1
 7123,8,19.0,Detractor,0,0
@@ -7185,7 +7185,7 @@ id,tenure,usage,nps,offer,renew
 7184,12,9.5,Detractor,1,1
 7185,10,16.9,Promoter,1,1
 7186,39,30.6,Promoter,0,1
-7187,30,5.8,Passive,1,0
+7187,30,5.8,Passive,1,1
 7188,8,19.3,Passive,1,0
 7189,43,24.5,Promoter,0,1
 7190,17,10.6,Detractor,1,1
@@ -7201,7 +7201,7 @@ id,tenure,usage,nps,offer,renew
 7200,3,15.1,Detractor,1,1
 7201,26,3.6,Passive,0,1
 7202,8,28.3,Promoter,0,1
-7203,14,19.8,Passive,1,0
+7203,14,19.8,Passive,1,1
 7204,7,35.8,Promoter,0,1
 7205,2,14.2,Passive,0,1
 7206,3,4.4,Detractor,1,0
@@ -7276,7 +7276,7 @@ id,tenure,usage,nps,offer,renew
 7275,27,17.4,Passive,0,1
 7276,26,22.9,Promoter,0,1
 7277,10,26.1,Passive,0,0
-7278,28,18.6,Passive,1,0
+7278,28,18.6,Passive,1,1
 7279,105,15.9,Promoter,0,1
 7280,42,19.7,Promoter,1,1
 7281,27,23.5,Promoter,0,0
@@ -7286,7 +7286,7 @@ id,tenure,usage,nps,offer,renew
 7285,22,25.0,Promoter,0,1
 7286,34,25.1,Promoter,0,1
 7287,2,31.1,Promoter,1,1
-7288,30,10.4,Passive,1,0
+7288,30,10.4,Passive,1,1
 7289,20,16.7,Promoter,1,1
 7290,34,20.2,Promoter,0,1
 7291,11,11.2,Passive,1,0
@@ -7297,7 +7297,7 @@ id,tenure,usage,nps,offer,renew
 7296,55,67.8,Promoter,0,1
 7297,30,21.8,Promoter,0,1
 7298,37,26.0,Promoter,0,1
-7299,24,17.0,Detractor,1,0
+7299,24,17.0,Detractor,1,1
 7300,18,27.7,Promoter,0,1
 7301,14,10.4,Detractor,1,1
 7302,54,8.8,Promoter,0,1
@@ -7306,17 +7306,17 @@ id,tenure,usage,nps,offer,renew
 7305,5,21.6,Passive,1,1
 7306,37,19.7,Promoter,0,1
 7307,43,19.1,Promoter,1,1
-7308,14,6.9,Passive,1,0
+7308,14,6.9,Passive,1,1
 7309,25,9.9,Detractor,1,1
 7310,8,13.4,Passive,1,1
 7311,34,14.8,Promoter,0,0
-7312,5,17.8,Detractor,1,0
+7312,5,17.8,Detractor,1,1
 7313,29,20.7,Promoter,0,1
 7314,9,5.4,Detractor,0,0
 7315,4,20.8,Passive,0,1
 7316,79,20.9,Promoter,0,1
 7317,15,8.8,Detractor,0,1
-7318,13,38.0,Promoter,1,1
+7318,13,38.0,Promoter,1,0
 7319,12,9.7,Detractor,1,1
 7320,19,14.8,Promoter,0,1
 7321,38,16.8,Promoter,1,1
@@ -7361,7 +7361,7 @@ id,tenure,usage,nps,offer,renew
 7360,23,14.3,Passive,1,1
 7361,12,27.6,Promoter,0,1
 7362,20,28.4,Promoter,0,1
-7363,14,17.0,Passive,1,0
+7363,14,17.0,Passive,1,1
 7364,16,17.5,Promoter,0,1
 7365,54,26.2,Promoter,0,0
 7366,29,23.3,Promoter,0,1
@@ -7389,13 +7389,13 @@ id,tenure,usage,nps,offer,renew
 7388,62,15.7,Promoter,0,1
 7389,25,7.1,Detractor,1,0
 7390,27,23.0,Passive,0,1
-7391,34,4.4,Detractor,1,0
+7391,34,4.4,Detractor,1,1
 7392,5,34.8,Promoter,0,1
 7393,58,12.7,Passive,0,0
 7394,35,31.7,Promoter,1,1
 7395,24,12.2,Detractor,1,0
 7396,15,29.7,Promoter,0,0
-7397,23,4.4,Detractor,1,0
+7397,23,4.4,Detractor,1,1
 7398,44,20.3,Promoter,0,1
 7399,47,20.0,Promoter,0,1
 7400,63,26.0,Promoter,0,1
@@ -7417,7 +7417,7 @@ id,tenure,usage,nps,offer,renew
 7416,12,13.6,Promoter,0,1
 7417,26,10.4,Detractor,1,1
 7418,40,18.7,Promoter,0,1
-7419,15,21.1,Passive,1,0
+7419,15,21.1,Passive,1,1
 7420,67,23.0,Promoter,1,1
 7421,3,23.4,Passive,0,1
 7422,29,20.1,Promoter,0,1
@@ -7432,7 +7432,7 @@ id,tenure,usage,nps,offer,renew
 7431,68,34.6,Promoter,0,1
 7432,27,14.9,Promoter,0,0
 7433,49,12.8,Passive,0,1
-7434,19,9.8,Detractor,1,0
+7434,19,9.8,Detractor,1,1
 7435,5,15.7,Detractor,1,1
 7436,18,3.5,Detractor,0,0
 7437,34,26.7,Promoter,0,1
@@ -7449,7 +7449,7 @@ id,tenure,usage,nps,offer,renew
 7448,4,4.3,Detractor,1,0
 7449,16,21.2,Promoter,0,1
 7450,17,12.2,Detractor,1,1
-7451,18,39.9,Promoter,1,1
+7451,18,39.9,Promoter,1,0
 7452,24,1.5,Passive,0,1
 7453,6,7.8,Passive,1,1
 7454,15,11.1,Passive,0,1
@@ -7470,7 +7470,7 @@ id,tenure,usage,nps,offer,renew
 7469,31,12.1,Detractor,1,1
 7470,20,27.8,Passive,1,1
 7471,9,20.3,Passive,1,1
-7472,8,14.2,Passive,1,0
+7472,8,14.2,Passive,1,1
 7473,24,15.9,Passive,1,1
 7474,41,9.7,Promoter,0,1
 7475,14,29.0,Passive,1,1
@@ -7490,7 +7490,7 @@ id,tenure,usage,nps,offer,renew
 7489,23,10.4,Detractor,1,0
 7490,10,14.1,Passive,1,1
 7491,25,9.6,Promoter,1,0
-7492,13,7.0,Detractor,1,0
+7492,13,7.0,Detractor,1,1
 7493,25,23.3,Promoter,1,1
 7494,29,19.9,Promoter,0,1
 7495,9,7.9,Detractor,1,1
@@ -7537,11 +7537,11 @@ id,tenure,usage,nps,offer,renew
 7536,18,17.0,Promoter,0,1
 7537,31,14.2,Detractor,1,1
 7538,20,14.9,Passive,1,1
-7539,53,19.4,Promoter,1,1
+7539,53,19.4,Promoter,1,0
 7540,30,12.6,Passive,0,1
 7541,21,11.3,Promoter,0,1
 7542,17,28.0,Promoter,0,1
-7543,34,7.7,Passive,1,0
+7543,34,7.7,Passive,1,1
 7544,27,8.9,Detractor,0,1
 7545,14,2.3,Detractor,1,0
 7546,2,24.4,Detractor,1,1
@@ -7576,7 +7576,7 @@ id,tenure,usage,nps,offer,renew
 7575,29,17.1,Passive,0,1
 7576,5,14.6,Detractor,1,0
 7577,38,20.5,Promoter,0,1
-7578,43,7.3,Passive,1,0
+7578,43,7.3,Passive,1,1
 7579,52,14.8,Promoter,0,1
 7580,8,11.2,Detractor,1,1
 7581,29,18.4,Detractor,1,1
@@ -7602,11 +7602,11 @@ id,tenure,usage,nps,offer,renew
 7601,30,5.2,Passive,0,1
 7602,3,19.1,Detractor,1,0
 7603,31,18.7,Promoter,0,1
-7604,26,20.6,Passive,1,0
+7604,26,20.6,Passive,1,1
 7605,12,6.6,Detractor,1,0
 7606,24,15.8,Promoter,0,1
 7607,26,15.2,Passive,0,0
-7608,7,23.0,Passive,1,0
+7608,7,23.0,Passive,1,1
 7609,14,18.2,Passive,0,0
 7610,15,11.7,Passive,0,1
 7611,6,19.0,Promoter,0,1
@@ -7670,8 +7670,8 @@ id,tenure,usage,nps,offer,renew
 7669,34,31.5,Promoter,0,1
 7670,34,33.0,Promoter,0,1
 7671,16,37.0,Promoter,0,1
-7672,14,0.7,Detractor,1,0
-7673,39,12.5,Passive,1,0
+7672,14,0.7,Detractor,1,1
+7673,39,12.5,Passive,1,1
 7674,25,12.6,Passive,0,1
 7675,73,27.2,Promoter,0,1
 7676,21,27.1,Promoter,0,1
@@ -7701,7 +7701,7 @@ id,tenure,usage,nps,offer,renew
 7700,62,21.5,Promoter,0,1
 7701,16,16.6,Detractor,1,1
 7702,24,19.3,Detractor,1,1
-7703,21,14.9,Passive,1,0
+7703,21,14.9,Passive,1,1
 7704,25,15.8,Promoter,0,1
 7705,9,11.9,Detractor,0,1
 7706,8,45.2,Promoter,0,1
@@ -7802,13 +7802,13 @@ id,tenure,usage,nps,offer,renew
 7801,28,19.0,Promoter,1,1
 7802,11,14.7,Detractor,1,1
 7803,29,11.1,Promoter,0,1
-7804,13,26.4,Passive,1,0
+7804,13,26.4,Passive,1,1
 7805,38,50.1,Promoter,1,1
 7806,4,18.5,Passive,1,1
 7807,23,20.4,Passive,0,1
 7808,13,58.0,Promoter,0,1
 7809,25,28.5,Promoter,0,1
-7810,21,12.5,Passive,1,0
+7810,21,12.5,Passive,1,1
 7811,29,10.3,Passive,1,1
 7812,24,8.7,Detractor,0,1
 7813,18,33.0,Promoter,0,1
@@ -7881,12 +7881,12 @@ id,tenure,usage,nps,offer,renew
 7880,32,11.6,Promoter,0,1
 7881,50,15.8,Promoter,0,1
 7882,36,8.0,Passive,0,1
-7883,14,18.0,Passive,1,0
+7883,14,18.0,Passive,1,1
 7884,62,37.9,Promoter,0,1
 7885,13,23.7,Passive,0,0
 7886,16,34.2,Promoter,0,1
 7887,17,24.2,Promoter,1,1
-7888,5,8.0,Passive,1,0
+7888,5,8.0,Passive,1,1
 7889,13,10.0,Detractor,1,1
 7890,23,16.3,Passive,1,1
 7891,36,15.0,Promoter,0,1
@@ -8059,7 +8059,7 @@ id,tenure,usage,nps,offer,renew
 8058,36,23.0,Promoter,0,1
 8059,23,35.7,Promoter,1,1
 8060,20,17.3,Passive,1,1
-8061,4,9.1,Passive,1,0
+8061,4,9.1,Passive,1,1
 8062,10,12.7,Detractor,1,1
 8063,5,20.3,Promoter,1,1
 8064,1,13.6,Detractor,1,0
@@ -8076,7 +8076,7 @@ id,tenure,usage,nps,offer,renew
 8075,12,2.8,Detractor,1,0
 8076,5,9.0,Detractor,1,0
 8077,55,20.9,Promoter,1,1
-8078,23,7.3,Passive,1,0
+8078,23,7.3,Passive,1,1
 8079,49,11.9,Promoter,0,1
 8080,8,30.7,Promoter,0,1
 8081,20,23.9,Promoter,0,1
@@ -8120,7 +8120,7 @@ id,tenure,usage,nps,offer,renew
 8119,45,17.7,Promoter,0,1
 8120,24,41.2,Promoter,0,1
 8121,4,20.4,Passive,1,1
-8122,22,14.4,Promoter,1,1
+8122,22,14.4,Promoter,1,0
 8123,75,4.2,Promoter,0,1
 8124,10,30.3,Promoter,0,0
 8125,9,8.0,Passive,1,1
@@ -8149,7 +8149,7 @@ id,tenure,usage,nps,offer,renew
 8148,54,12.4,Promoter,0,1
 8149,11,18.2,Passive,1,1
 8150,55,21.3,Promoter,0,1
-8151,29,9.0,Passive,1,0
+8151,29,9.0,Passive,1,1
 8152,76,4.9,Promoter,0,1
 8153,5,14.8,Detractor,0,1
 8154,10,14.0,Passive,0,1
@@ -8282,7 +8282,7 @@ id,tenure,usage,nps,offer,renew
 8281,6,18.6,Promoter,1,1
 8282,13,32.4,Promoter,0,1
 8283,19,25.1,Promoter,0,1
-8284,21,15.0,Passive,1,0
+8284,21,15.0,Passive,1,1
 8285,9,20.8,Promoter,0,1
 8286,23,9.7,Passive,0,0
 8287,25,5.4,Detractor,1,1
@@ -8321,7 +8321,7 @@ id,tenure,usage,nps,offer,renew
 8320,15,14.5,Passive,0,1
 8321,16,12.2,Promoter,0,1
 8322,8,10.3,Passive,1,1
-8323,8,16.5,Detractor,1,0
+8323,8,16.5,Detractor,1,1
 8324,20,9.2,Passive,1,1
 8325,39,5.8,Passive,0,1
 8326,24,26.2,Promoter,0,1
@@ -8385,7 +8385,7 @@ id,tenure,usage,nps,offer,renew
 8384,39,27.1,Passive,0,1
 8385,57,22.3,Promoter,0,0
 8386,57,13.5,Promoter,0,1
-8387,12,17.9,Passive,1,0
+8387,12,17.9,Passive,1,1
 8388,34,9.8,Passive,1,1
 8389,56,17.3,Promoter,0,1
 8390,20,23.7,Promoter,0,1
@@ -8421,7 +8421,7 @@ id,tenure,usage,nps,offer,renew
 8420,3,14.2,Detractor,1,1
 8421,7,4.9,Detractor,1,0
 8422,17,4.0,Detractor,0,0
-8423,40,10.9,Passive,1,0
+8423,40,10.9,Passive,1,1
 8424,46,15.0,Promoter,0,1
 8425,7,5.9,Detractor,0,1
 8426,32,8.2,Detractor,1,1
@@ -8430,7 +8430,7 @@ id,tenure,usage,nps,offer,renew
 8429,28,20.0,Promoter,0,1
 8430,16,11.8,Passive,1,1
 8431,15,9.2,Passive,1,1
-8432,13,10.2,Passive,1,0
+8432,13,10.2,Passive,1,1
 8433,11,16.6,Passive,0,1
 8434,16,12.6,Passive,0,0
 8435,25,12.1,Promoter,0,1
@@ -8438,7 +8438,7 @@ id,tenure,usage,nps,offer,renew
 8437,70,15.0,Promoter,0,1
 8438,46,22.1,Promoter,0,1
 8439,31,14.2,Passive,0,0
-8440,4,11.2,Detractor,1,0
+8440,4,11.2,Detractor,1,1
 8441,1,9.2,Detractor,1,0
 8442,25,11.2,Promoter,0,0
 8443,33,19.1,Passive,1,1
@@ -8458,7 +8458,7 @@ id,tenure,usage,nps,offer,renew
 8457,44,7.4,Promoter,0,1
 8458,19,16.3,Passive,0,1
 8459,50,15.6,Promoter,0,1
-8460,13,14.3,Passive,1,0
+8460,13,14.3,Passive,1,1
 8461,50,17.8,Promoter,0,1
 8462,53,23.1,Promoter,0,1
 8463,29,25.1,Promoter,0,1
@@ -8518,12 +8518,12 @@ id,tenure,usage,nps,offer,renew
 8517,27,19.3,Passive,0,1
 8518,48,15.3,Promoter,0,1
 8519,39,44.2,Promoter,0,1
-8520,5,17.4,Passive,1,0
+8520,5,17.4,Passive,1,1
 8521,20,21.7,Promoter,0,1
 8522,20,20.1,Promoter,0,1
 8523,32,13.5,Promoter,0,1
 8524,4,4.4,Passive,0,0
-8525,33,5.4,Detractor,1,0
+8525,33,5.4,Detractor,1,1
 8526,7,34.4,Passive,1,1
 8527,5,12.0,Passive,0,0
 8528,11,21.5,Passive,1,1
@@ -8592,7 +8592,7 @@ id,tenure,usage,nps,offer,renew
 8591,90,16.5,Promoter,1,1
 8592,6,5.3,Detractor,1,0
 8593,32,5.9,Detractor,1,1
-8594,19,12.4,Detractor,1,0
+8594,19,12.4,Detractor,1,1
 8595,99,9.9,Promoter,0,1
 8596,25,4.2,Passive,0,1
 8597,17,15.5,Passive,1,1
@@ -8705,8 +8705,8 @@ id,tenure,usage,nps,offer,renew
 8704,16,17.3,Promoter,0,1
 8705,48,34.2,Promoter,0,1
 8706,26,14.6,Detractor,1,1
-8707,14,9.9,Detractor,1,0
-8708,20,18.5,Detractor,1,0
+8707,14,9.9,Detractor,1,1
+8708,20,18.5,Detractor,1,1
 8709,13,20.0,Passive,1,1
 8710,20,15.3,Passive,1,1
 8711,31,19.8,Promoter,0,1
@@ -8731,7 +8731,7 @@ id,tenure,usage,nps,offer,renew
 8730,10,13.0,Passive,0,0
 8731,7,6.9,Detractor,1,0
 8732,12,12.9,Passive,0,0
-8733,26,14.8,Promoter,1,1
+8733,26,14.8,Promoter,1,0
 8734,29,29.0,Promoter,0,1
 8735,54,10.3,Promoter,0,1
 8736,26,15.6,Promoter,0,1
@@ -8770,7 +8770,7 @@ id,tenure,usage,nps,offer,renew
 8769,20,19.7,Passive,1,1
 8770,17,39.7,Promoter,0,1
 8771,25,5.8,Detractor,1,0
-8772,12,12.3,Passive,1,0
+8772,12,12.3,Passive,1,1
 8773,29,25.1,Promoter,0,1
 8774,10,20.1,Passive,1,1
 8775,43,11.0,Passive,0,1
@@ -8829,13 +8829,13 @@ id,tenure,usage,nps,offer,renew
 8828,18,18.6,Promoter,1,1
 8829,21,27.6,Promoter,0,1
 8830,49,6.3,Promoter,0,1
-8831,35,4.9,Passive,1,0
+8831,35,4.9,Passive,1,1
 8832,43,12.6,Passive,0,1
 8833,3,24.1,Promoter,1,0
 8834,32,6.6,Passive,1,1
 8835,7,10.3,Detractor,1,0
 8836,18,13.7,Detractor,0,0
-8837,13,15.4,Detractor,1,0
+8837,13,15.4,Detractor,1,1
 8838,25,19.2,Promoter,1,1
 8839,30,19.3,Promoter,0,0
 8840,4,7.3,Detractor,1,0
@@ -8845,7 +8845,7 @@ id,tenure,usage,nps,offer,renew
 8844,43,9.6,Passive,0,1
 8845,6,33.4,Promoter,0,0
 8846,9,22.2,Passive,1,1
-8847,23,19.0,Promoter,1,1
+8847,23,19.0,Promoter,1,0
 8848,18,15.9,Promoter,0,0
 8849,12,11.0,Detractor,1,1
 8850,20,24.5,Promoter,1,1
@@ -8938,7 +8938,7 @@ id,tenure,usage,nps,offer,renew
 8937,3,11.5,Detractor,1,0
 8938,40,24.4,Promoter,0,1
 8939,28,11.1,Passive,0,1
-8940,29,8.7,Detractor,1,0
+8940,29,8.7,Detractor,1,1
 8941,8,18.2,Passive,0,1
 8942,29,7.8,Passive,0,1
 8943,32,6.7,Promoter,0,0
@@ -8991,7 +8991,7 @@ id,tenure,usage,nps,offer,renew
 8990,36,14.7,Promoter,0,0
 8991,47,18.7,Promoter,0,1
 8992,82,14.4,Promoter,0,1
-8993,6,9.5,Detractor,1,0
+8993,6,9.5,Detractor,1,1
 8994,40,20.3,Passive,1,1
 8995,15,6.1,Detractor,0,0
 8996,20,24.3,Promoter,0,1
@@ -9027,7 +9027,7 @@ id,tenure,usage,nps,offer,renew
 9026,31,8.3,Detractor,1,0
 9027,5,28.9,Passive,1,1
 9028,3,33.0,Promoter,0,1
-9029,19,12.2,Detractor,1,0
+9029,19,12.2,Detractor,1,1
 9030,18,15.6,Promoter,0,0
 9031,19,24.1,Passive,0,1
 9032,17,6.0,Detractor,1,0
@@ -9044,7 +9044,7 @@ id,tenure,usage,nps,offer,renew
 9043,20,28.1,Promoter,0,1
 9044,9,15.6,Detractor,0,0
 9045,9,18.0,Detractor,1,0
-9046,37,15.4,Passive,1,0
+9046,37,15.4,Passive,1,1
 9047,16,26.5,Promoter,0,1
 9048,19,31.8,Promoter,0,0
 9049,31,10.1,Passive,1,1
@@ -9166,7 +9166,7 @@ id,tenure,usage,nps,offer,renew
 9165,8,2.0,Detractor,1,0
 9166,27,16.3,Passive,1,1
 9167,9,24.3,Promoter,0,1
-9168,72,26.7,Promoter,1,1
+9168,72,26.7,Promoter,1,0
 9169,20,17.5,Detractor,1,1
 9170,19,14.9,Passive,1,1
 9171,15,33.9,Promoter,0,1
@@ -9178,7 +9178,7 @@ id,tenure,usage,nps,offer,renew
 9177,40,11.0,Passive,0,0
 9178,24,19.2,Passive,0,1
 9179,24,10.9,Passive,1,1
-9180,33,10.0,Passive,1,0
+9180,33,10.0,Passive,1,1
 9181,21,18.7,Passive,0,1
 9182,11,22.1,Promoter,1,1
 9183,19,18.1,Passive,1,1
@@ -9246,7 +9246,7 @@ id,tenure,usage,nps,offer,renew
 9245,34,10.0,Passive,1,1
 9246,16,36.3,Promoter,1,1
 9247,21,29.3,Promoter,0,1
-9248,12,10.3,Detractor,1,0
+9248,12,10.3,Detractor,1,1
 9249,32,32.4,Promoter,1,1
 9250,16,14.9,Passive,0,1
 9251,3,19.0,Detractor,0,1
@@ -9319,7 +9319,7 @@ id,tenure,usage,nps,offer,renew
 9318,7,10.3,Detractor,1,0
 9319,12,25.2,Promoter,1,1
 9320,18,26.6,Promoter,0,1
-9321,32,7.6,Passive,1,0
+9321,32,7.6,Passive,1,1
 9322,11,15.9,Passive,0,1
 9323,10,14.9,Detractor,1,0
 9324,34,13.1,Passive,1,1
@@ -9333,7 +9333,7 @@ id,tenure,usage,nps,offer,renew
 9332,31,44.0,Promoter,0,1
 9333,19,18.1,Promoter,0,1
 9334,33,13.5,Passive,0,1
-9335,18,1.7,Detractor,1,0
+9335,18,1.7,Detractor,1,1
 9336,5,5.0,Detractor,1,1
 9337,31,13.5,Promoter,0,1
 9338,27,10.4,Passive,1,1
@@ -9350,7 +9350,7 @@ id,tenure,usage,nps,offer,renew
 9349,40,62.4,Promoter,0,1
 9350,31,20.7,Promoter,0,1
 9351,3,8.1,Detractor,1,0
-9352,14,10.5,Detractor,1,0
+9352,14,10.5,Detractor,1,1
 9353,32,12.5,Promoter,0,1
 9354,20,19.2,Passive,0,1
 9355,10,4.2,Detractor,1,1
@@ -9487,7 +9487,7 @@ id,tenure,usage,nps,offer,renew
 9486,8,28.0,Promoter,0,1
 9487,11,21.7,Passive,0,1
 9488,14,12.0,Detractor,1,1
-9489,4,3.1,Detractor,1,0
+9489,4,3.1,Detractor,1,1
 9490,8,4.3,Detractor,1,1
 9491,30,27.8,Promoter,0,1
 9492,22,4.7,Passive,0,1
@@ -9506,11 +9506,11 @@ id,tenure,usage,nps,offer,renew
 9505,36,38.0,Promoter,1,1
 9506,17,9.9,Detractor,1,1
 9507,31,12.9,Promoter,0,1
-9508,6,13.9,Detractor,1,0
+9508,6,13.9,Detractor,1,1
 9509,3,20.7,Passive,0,0
 9510,20,19.2,Passive,1,1
 9511,54,10.3,Passive,0,0
-9512,22,18.6,Passive,1,0
+9512,22,18.6,Passive,1,1
 9513,49,26.2,Promoter,0,1
 9514,34,20.6,Promoter,1,0
 9515,9,4.6,Detractor,0,0
@@ -9530,7 +9530,7 @@ id,tenure,usage,nps,offer,renew
 9529,13,18.0,Passive,0,1
 9530,10,45.5,Promoter,0,1
 9531,13,19.6,Passive,0,1
-9532,13,1.5,Detractor,1,0
+9532,13,1.5,Detractor,1,1
 9533,9,11.8,Detractor,1,1
 9534,36,17.4,Passive,0,1
 9535,51,29.9,Promoter,0,1
@@ -9541,7 +9541,7 @@ id,tenure,usage,nps,offer,renew
 9540,47,13.2,Promoter,0,1
 9541,35,9.4,Promoter,0,1
 9542,6,5.1,Detractor,1,0
-9543,26,3.5,Detractor,1,0
+9543,26,3.5,Detractor,1,1
 9544,75,28.1,Promoter,0,1
 9545,11,15.1,Detractor,1,1
 9546,21,14.5,Promoter,0,1
@@ -9550,7 +9550,7 @@ id,tenure,usage,nps,offer,renew
 9549,9,39.4,Promoter,0,1
 9550,1,22.7,Promoter,0,1
 9551,21,23.5,Promoter,0,1
-9552,25,6.3,Detractor,1,0
+9552,25,6.3,Detractor,1,1
 9553,71,15.9,Promoter,0,1
 9554,22,5.6,Detractor,1,0
 9555,13,21.3,Passive,1,1
@@ -9687,7 +9687,7 @@ id,tenure,usage,nps,offer,renew
 9686,74,13.0,Promoter,0,1
 9687,15,13.1,Passive,0,1
 9688,15,20.1,Detractor,1,0
-9689,16,7.0,Passive,1,0
+9689,16,7.0,Passive,1,1
 9690,25,13.4,Passive,0,1
 9691,11,28.6,Promoter,0,1
 9692,10,15.7,Passive,0,0
@@ -9757,7 +9757,7 @@ id,tenure,usage,nps,offer,renew
 9756,25,10.4,Promoter,0,0
 9757,70,13.3,Promoter,0,1
 9758,12,7.7,Detractor,1,0
-9759,3,10.7,Detractor,1,0
+9759,3,10.7,Detractor,1,1
 9760,30,16.9,Promoter,1,1
 9761,7,32.1,Promoter,0,1
 9762,23,18.2,Passive,1,1
@@ -9774,7 +9774,7 @@ id,tenure,usage,nps,offer,renew
 9773,67,11.9,Promoter,0,1
 9774,42,16.3,Promoter,0,1
 9775,67,40.6,Promoter,0,1
-9776,5,15.7,Detractor,1,0
+9776,5,15.7,Detractor,1,1
 9777,25,16.0,Promoter,0,1
 9778,19,19.0,Promoter,0,1
 9779,5,38.0,Promoter,1,1
@@ -9808,7 +9808,7 @@ id,tenure,usage,nps,offer,renew
 9807,37,13.6,Promoter,1,1
 9808,25,38.5,Promoter,0,1
 9809,10,43.9,Promoter,0,1
-9810,42,22.5,Promoter,1,1
+9810,42,22.5,Promoter,1,0
 9811,3,18.2,Passive,1,1
 9812,32,9.5,Promoter,1,1
 9813,53,7.6,Passive,0,1
@@ -9826,7 +9826,7 @@ id,tenure,usage,nps,offer,renew
 9825,8,20.5,Passive,1,1
 9826,9,8.2,Detractor,1,0
 9827,25,13.0,Passive,1,1
-9828,7,8.6,Detractor,1,0
+9828,7,8.6,Detractor,1,1
 9829,28,26.1,Promoter,0,1
 9830,39,20.2,Promoter,0,1
 9831,9,28.4,Promoter,0,1
@@ -9836,7 +9836,7 @@ id,tenure,usage,nps,offer,renew
 9835,25,12.1,Promoter,0,0
 9836,36,4.7,Passive,1,1
 9837,6,13.7,Passive,0,0
-9838,22,15.1,Detractor,1,0
+9838,22,15.1,Detractor,1,1
 9839,36,4.7,Detractor,1,1
 9840,15,11.2,Detractor,1,0
 9841,52,14.0,Promoter,0,1
@@ -9874,7 +9874,7 @@ id,tenure,usage,nps,offer,renew
 9873,29,28.9,Promoter,0,1
 9874,10,4.3,Passive,0,0
 9875,33,10.5,Passive,1,1
-9876,28,6.5,Detractor,1,0
+9876,28,6.5,Detractor,1,1
 9877,10,6.2,Detractor,1,1
 9878,3,6.2,Detractor,1,0
 9879,12,34.1,Promoter,0,1
@@ -9902,7 +9902,7 @@ id,tenure,usage,nps,offer,renew
 9901,27,3.1,Detractor,1,0
 9902,13,24.3,Promoter,0,1
 9903,2,17.1,Passive,0,1
-9904,14,19.6,Detractor,1,0
+9904,14,19.6,Detractor,1,1
 9905,16,2.5,Detractor,1,0
 9906,22,44.9,Promoter,0,1
 9907,81,37.1,Promoter,0,1
@@ -9919,7 +9919,7 @@ id,tenure,usage,nps,offer,renew
 9918,55,9.8,Promoter,1,1
 9919,36,38.8,Promoter,0,1
 9920,24,26.3,Promoter,0,1
-9921,23,12.2,Passive,1,0
+9921,23,12.2,Passive,1,1
 9922,39,4.4,Detractor,1,0
 9923,54,9.3,Promoter,0,1
 9924,18,22.9,Promoter,0,1
@@ -9933,7 +9933,7 @@ id,tenure,usage,nps,offer,renew
 9932,15,20.9,Promoter,1,1
 9933,20,9.0,Passive,0,1
 9934,4,18.6,Promoter,0,1
-9935,24,39.1,Promoter,1,1
+9935,24,39.1,Promoter,1,0
 9936,11,11.8,Detractor,1,1
 9937,27,34.5,Promoter,0,1
 9938,13,13.9,Detractor,1,0
@@ -9984,7 +9984,7 @@ id,tenure,usage,nps,offer,renew
 9983,20,20.0,Passive,1,1
 9984,30,16.1,Passive,1,1
 9985,6,25.7,Promoter,0,1
-9986,6,3.5,Detractor,1,0
+9986,6,3.5,Detractor,1,1
 9987,16,16.9,Passive,1,1
 9988,8,30.7,Promoter,0,1
 9989,65,10.5,Promoter,0,1
@@ -9993,7 +9993,7 @@ id,tenure,usage,nps,offer,renew
 9992,57,16.9,Promoter,0,1
 9993,15,14.0,Passive,1,1
 9994,20,30.6,Promoter,0,1
-9995,12,13.7,Detractor,1,0
+9995,12,13.7,Detractor,1,1
 9996,29,35.2,Promoter,0,1
 9997,44,18.9,Promoter,0,1
 9998,23,26.2,Promoter,0,1
